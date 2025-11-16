@@ -1,0 +1,2 @@
+
+export const MINIMUM_MONTHLY_CONTRIBUTION = 40;
